@@ -1,3 +1,6 @@
+import dns from "node:dns";
+dns.setServers(["1.1.1.1", "1.0.0.1"]);
+
 import dotenv from "dotenv";
 import express from "express";
 import cors from "cors";
