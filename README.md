@@ -1,41 +1,24 @@
-# Todo MERN
 
-A simple full-stack Todo application built using the MERN stack.
+
+# Todo MERN App
+
+A full-stack Todo application built using the MERN stack with CRUD functionality and MongoDB Atlas for cloud data storage.
+
+## Live Demo
+
+[Open Todo App](https://todo-mern-app-two.vercel.app/)
 
 ## Tech Stack
 
-- **Frontend:** React, Vite, JavaScript, CSS
+- **Frontend:** React, Vite
 - **Backend:** Node.js, Express.js
-- **Database:** MongoDB, Mongoose
-- **Other:** REST API, Fetch API, dotenv, CORS
+- **Database:** MongoDB Atlas
+- **Deployment:** Vercel, Render
 
 ## Features
 
 - Create todos
 - View all todos
-- Update todos
+- Edit todos
 - Delete todos
-- Persistent storage using MongoDB
-
-## Project Structure
-
-- `client/` – React frontend
-- `server/` – Express backend and MongoDB integration
-
-## Run Locally
-
-**Backend**
-```bash
-cd server
-npm install
-node server.js
-```
-
-**Frontend** (in a separate terminal)
-```bash
-cd client
-npm install
-npm run dev
-```
-
-Configure the required environment variables using the provided `.env.example` files before running.
+- Persistent cloud storage
